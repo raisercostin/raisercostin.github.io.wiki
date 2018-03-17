@@ -12,3 +12,9 @@
 - http://government-2020.dupress.com/driver/artificial-intelligence/
 - jobs in the future AI world
   - https://80000hours.org/2016/03/which-skills-make-you-most-employable/
+
+## 2018-03-17
+- kaggle - stackoverflow for data scientists - https://www.kaggle.com
+- datasets to play with
+  - https://www.kaggle.com/surveys/2017 - see more about tools Data Scientists use
+- apache spark - https://en.m.wikipedia.org/wiki/Ion_Stoica
