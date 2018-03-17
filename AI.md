@@ -18,3 +18,6 @@
 - datasets to play with
   - https://www.kaggle.com/surveys/2017 - see more about tools Data Scientists use
 - apache spark - https://en.m.wikipedia.org/wiki/Ion_Stoica
+- https://spark.apache.org/graphx/
+- https://databricks.com/ - The Databricks Unified Analytics Platform
+  - on google - https://docs.databricks.com/user-guide/faq/google-cloud-storage.html
