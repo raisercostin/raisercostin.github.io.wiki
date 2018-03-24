@@ -21,3 +21,6 @@
 - https://spark.apache.org/graphx/
 - https://databricks.com/ - The Databricks Unified Analytics Platform
   - on google - https://docs.databricks.com/user-guide/faq/google-cloud-storage.html
+
+## 2018-03-24
+- dota2 - https://www.youtube.com/watch?v=jAu1ZsTCA64
