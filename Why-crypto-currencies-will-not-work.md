@@ -1,4 +1,5 @@
-# Why they will not work:
+# Why they will not work
+
 1. Technical
    - scalability - as the system grows is harder and harder to manage transactions
    - splitting the network - working offline
@@ -11,12 +12,14 @@
 3. Others
    - Moral problems - you hide things in the name of [[privacy|Why privacy is bad]]
 
+
 # Concerns
 - Not clear what are full implications of capped size: deflation among them.
 
 # What will work
 - playing short term luck games hoping to guess the big players direction
 - creating a voucher/virtual currency that is controlled by both authorities and groups. See namek.
+- what about [[BlockChain]]
 
 # Resources
 - https://en.wikipedia.org/wiki/Ethereum
