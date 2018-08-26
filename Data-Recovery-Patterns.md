@@ -1,3 +1,9 @@
+# Notions
+- storage cloning: disk, partition, system
+- storage imaging
+
+## See
+- https://smallbusiness.chron.com/difference-between-disk-cloning-disk-imaging-68100.html
 # Patterns
 
 ## Raw copy of entire sdcard
