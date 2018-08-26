@@ -3,6 +3,9 @@
 ## Raw copy of entire sdcard
 - http://hddguru.com/software/HDD-Raw-Copy-Tool/
 
+## Raw copy/clone of entire disk, system or partition
+- Install AOMEI Backupper tool - install it on a penusb with SARDU
+
 # Quircks
 - reading partitions via backdoor - http://www.chrysocome.net/dd-backdoor: `c:\apps\sysinternals\diskext.exe`
 
