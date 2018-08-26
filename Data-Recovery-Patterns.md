@@ -1,6 +1,6 @@
 # Notions
-- storage cloning: disk, partition, system
-- storage imaging - save a disk/partition/system to a image. Later the image can be restored, cloned.
+- disk cloning: disk, partition, system - copying a disk/partition/system to another one. Usually needed when changing the disk and a reinstall is not wanted. Disk cloning can be done directly or through disk imaging.
+- disk imaging - save a disk/partition/system to a image. Later the image can be restored, cloned.
 
 ## See
 - https://smallbusiness.chron.com/difference-between-disk-cloning-disk-imaging-68100.html
@@ -13,7 +13,7 @@
 ## Cloning
 - Install AOMEI Backupper tool - install it on a penusb with SARDU
 
-## Imagging
+## Imaging
 - Install Acronis True Image 2017
   - download iso - http://dl2.acronis.com/u/AcronisTrueImage2017_NG.iso
   - install it with YUMI - Unlisted - GRUB
