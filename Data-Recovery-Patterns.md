@@ -4,6 +4,7 @@
 
 ## See
 - https://smallbusiness.chron.com/difference-between-disk-cloning-disk-imaging-68100.html
+
 # Patterns
 
 ## Raw copy of entire sdcard
@@ -11,6 +12,16 @@
 
 ## Raw copy/clone of entire disk, system or partition
 - Install AOMEI Backupper tool - install it on a penusb with SARDU
+
+## Boot multiple OS
+- Use YUMI. Discover additional stuff with SARDU.
+- In YUMI when adding unlisted images try several ways to boot them: GRUB, linusys
+
+## Search OS images
+- archiveos - https://sourceforge.net/projects/archiveos/
+- YUMI - download links
+- SARDU - download links
+
 
 # Quircks
 - reading partitions via backdoor - http://www.chrysocome.net/dd-backdoor: `c:\apps\sysinternals\diskext.exe`
