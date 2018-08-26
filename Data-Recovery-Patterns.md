@@ -1,6 +1,6 @@
 # Notions
 - storage cloning: disk, partition, system
-- storage imaging
+- storage imaging - save a disk/partition/system to a image. Later the image can be restored, cloned.
 
 ## See
 - https://smallbusiness.chron.com/difference-between-disk-cloning-disk-imaging-68100.html
@@ -10,8 +10,13 @@
 ## Raw copy of entire sdcard
 - http://hddguru.com/software/HDD-Raw-Copy-Tool/
 
-## Raw copy/clone of entire disk, system or partition
+## Cloning
 - Install AOMEI Backupper tool - install it on a penusb with SARDU
+
+## Imagging
+- Install Acronis True Image 2017
+  - download iso - http://dl2.acronis.com/u/AcronisTrueImage2017_NG.iso
+  - install it with YUMI - Unlisted - GRUB
 
 ## Boot multiple OS
 - Use YUMI. Discover additional stuff with SARDU.
