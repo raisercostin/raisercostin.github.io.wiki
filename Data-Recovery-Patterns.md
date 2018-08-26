@@ -4,6 +4,7 @@
 
 ## See
 - https://smallbusiness.chron.com/difference-between-disk-cloning-disk-imaging-68100.html
+- https://www.pcworld.com/article/2029832/backing-up-your-entire-drive-cloning-vs-imaging.html
 
 # Patterns
 
@@ -11,12 +12,13 @@
 - http://hddguru.com/software/HDD-Raw-Copy-Tool/
 
 ## Cloning
-- Install AOMEI Backupper tool - install it on a penusb with SARDU
+- AOMEI Backupper tool
+  - install it on YUMI - Unlisted ISO(GRUB)
 
 ## Imaging
 - Install Acronis True Image 2017
   - download iso - http://dl2.acronis.com/u/AcronisTrueImage2017_NG.iso
-  - install it with YUMI - Unlisted - GRUB
+  - install it with YUMI - Unlisted ISO(GRUB)
 
 ## Boot multiple OS
 - Use YUMI. Discover additional stuff with SARDU.
