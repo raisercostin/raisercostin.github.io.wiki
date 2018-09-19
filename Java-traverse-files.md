@@ -3,8 +3,9 @@
 2. `java.nio.Files.newDirectoryStream` - NIO & NIO2 - new java IO
 3. `org.apache.commons.io.FileUtils.iterateFiles` and `org.apache.commons.io.FileUtils.iterateFilesAndDirs` (commons-io:2.6) - uses jdk7 but File.listFiles
 4. `com.google.common.io.Files.fileTreeTraverser` (guava:26.0) uses jdk7 but File.listFiles
-5. `java.nio.Files.walk` - uses newDirectoryStream and returns a Stream<Path>
-6. `java.nio.Files.walkFileTree` - uses newDirectoryStream by using a java.nio.file.FileVisitor
+5. `com.google.common.io.Files.fileTraverser` - https://google.github.io/guava/releases/snapshot/api/docs/com/google/common/io/Files.html#fileTraverser--
+6. `java.nio.Files.walk` - uses newDirectoryStream and returns a Stream<Path>
+7. `java.nio.Files.walkFileTree` - uses newDirectoryStream by using a java.nio.file.FileVisitor
 
 # More resources
 - See how a Finder is implemented at https://docs.oracle.com/javase/tutorial/displayCode.html?code=https://docs.oracle.com/javase/tutorial/essential/io/examples/Find.java
