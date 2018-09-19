@@ -1,10 +1,10 @@
 # Methods
-1. java.io.File.listFiles - old java IO
-2. java.nio.Files.newDirectoryStream - NIO & NIO2 - new java IO
-3. org.apache.commons.io.FileUtils.iterateFiles org.apache.commons.io.FileUtils.iterateFilesAndDirs (commons-io:2.6) - uses jdk7 but File.listFiles
-4. com.google.common.io.Files.fileTreeTraverser (guava:26.0) uses jdk7 but File.listFiles
-5. java.nio.Files.walk - uses newDirectoryStream and returns a Stream<Path>
-6. java.nio.Files.walkFileTree - uses newDirectoryStream by using a java.nio.file.FileVisitor
+1. `java.io.File.listFiles` - old java IO
+2. `java.nio.Files.newDirectoryStream` - NIO & NIO2 - new java IO
+3. `org.apache.commons.io.FileUtils.iterateFiles` and `org.apache.commons.io.FileUtils.iterateFilesAndDirs` (commons-io:2.6) - uses jdk7 but File.listFiles
+4. `com.google.common.io.Files.fileTreeTraverser` (guava:26.0) uses jdk7 but File.listFiles
+5. `java.nio.Files.walk` - uses newDirectoryStream and returns a Stream<Path>
+6. `java.nio.Files.walkFileTree` - uses newDirectoryStream by using a java.nio.file.FileVisitor
 
 # More resources
 - See how a Finder is implemented at https://docs.oracle.com/javase/tutorial/displayCode.html?code=https://docs.oracle.com/javase/tutorial/essential/io/examples/Find.java
@@ -13,7 +13,7 @@
 - parallel iterate using Files.walkFileTree - https://stackoverflow.com/questions/17732819/parallel-version-of-files-walkfiletree-java-or-scala
 - File.listFiles  is also an option but is using old java IO library.
 - walkFileTree example - https://www.concretepage.com/java/jdk7/traverse-directory-structure-using-files-walkfiletree-java-nio2
-- com.google.common.io.Files.fileTreeTraverser is uses File.listFiles but also com.google.common.collect.TreeTraverser that is a generic way to traverse a tree.
+- `com.google.common.io.Files.fileTreeTraverser` is uses `File.listFiles` but also the deprecated `com.google.common.collect.TreeTraverser` (better `com.google.common.graph.Traverser`)  that is a generic way to traverse a tree.
 
 # Sequence diagram
 Comparison of how to traverse files in jdk7 using Files.walk, Files.walkFileTree and Files.newDirectoryStream.
