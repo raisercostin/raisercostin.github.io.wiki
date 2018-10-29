@@ -15,6 +15,7 @@
 - File.listFiles  is also an option but is using old java IO library.
 - walkFileTree example - https://www.concretepage.com/java/jdk7/traverse-directory-structure-using-files-walkfiletree-java-nio2
 - `com.google.common.io.Files.fileTreeTraverser` is uses `File.listFiles` but also the deprecated `com.google.common.collect.TreeTraverser` (better `com.google.common.graph.Traverser`)  that is a generic way to traverse a tree.
+- https://stackoverflow.com/questions/20987214/recursively-list-all-files-within-a-directory-using-nio-file-directorystream
 
 # Sequence diagram
 Comparison of how to traverse files in jdk7 using Files.walk, Files.walkFileTree and Files.newDirectoryStream.
