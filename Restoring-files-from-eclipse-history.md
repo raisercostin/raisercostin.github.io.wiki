@@ -1,0 +1,1 @@
+In case you lost files and edited in eclipse you could search them inside: `<workspace>/.metadata/.plugins/org.eclipse.core.resources/.history/` like is described https://wiki.eclipse.org/FAQ_Where_is_the_workspace_local_history_stored%3F
