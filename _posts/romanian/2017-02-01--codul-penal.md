@@ -14,6 +14,8 @@ Codul penal in varianta din 2015.
 
 Linkuri:
 
+- https://github.com/raisercostin/namek-legi/wiki
+- http://legislatie.just.ro/Public/RezultateCautare?tipdoc=90
 * [Istoric Codul Penal - Camera Deputatilor Legis - LEGE nr.286 din 17 iulie 2009](http://www.cdep.ro/pls/legis/legis_pck.htp_act?ida=90250)
 * [Codul Penal Actualizat 2015](http://www.euroavocatura.ro/print2.php?print2=lege&idItem=1178)
 * [Ordonanta Urgenta modificare cod penal 2017 original](http://www.monitoruloficial.ro/emonitornew/emonviewmof.php?fid=MS43NTM3OTA5MDEzNjM5RSszMA==)
