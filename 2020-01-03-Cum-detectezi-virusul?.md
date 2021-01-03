@@ -1,3 +1,7 @@
+![](https://image.freepik.com/free-vector/close-up-isolated-object-different-types-virus_1308-42074.jpg)
+
+![](https://www.ponyonwheels.com/73-medium_default/cube-de-tri-de-formes.jpg)
+
 Un individ invata sa recunoasca rauvoitorii bazat pe caracteristicile lor. Dureaza, dar paguba provocata e suficient de puternica pentru a-l proteja in viitor de persoane toxice: cu tendinte agresive, rautacioase, santajiste, lenese, inselatoare, credule, etc.
 
 Un organism invata sa recunoasca rauvoitorii (de marimea virusurilor) bazat pe caracteristicile lor **fizice**. Dureaza, dar paguba provocata e suficient de puternica pentru a-l proteja in viitor de intrusi.
@@ -15,5 +19,11 @@ Intrebari & Raspunsuri
    Un antivirus nu este ceva de complexitatea unui virus. El nu e mo masina care trebuie sa functioneze intr-un fel anume. El e un coktail de substante standard plus cateva substante cu forma speciala pentru a face organismul sa creada ca e atacat de un virus. Coktailul a fost facut demult. Ce a fost dificila e gasirea formelor suficient de similare cu a virusilor incat organismul sa-l detecteze la fel ca pe virus. Majoritatea componentelor din antivirus sunt refolosite.
 5. Ce ne facem cu chimicalele din antivirus?
    Un antivirus e plin de substante inactive. Chiar si formele sunt inactive pentru ca esential la ele este forma nu substanta. Restul sunt umplutura pentru a transporta si a tine laolalta formele.
-6. Dar inca nu am studiat suficient efectele anti-virusului
-   
+6. Nu a fost suficient timp pentru a studia efectele anti-virusului nu?
+   Un antivirus nu contine substante active deci este mai putin agresiv fata de medicamente care contin substante active care pot modifica functionalitatea organismului. Antivirusul trebuie testat doar pentru a nu genera un raspuns prea dur al organismului la prezenta sa.
+7. Esti medic? De unde sti tu ca asa e?
+   Nu, nu sunt medic. Dar fac distinctia intre clor molecular si clor atomic si inteleg ordinele de marime ale quarcilor, atomului, moleculei, moleculei organice, virusului, bacteriei, celulelor, tesutului, organului.
+
+Ma pot insela dar am cautat sa gasesc o explicatie a functionarii antivirusului pentru o persoana normala.
+
+![](https://i.pinimg.com/originals/ba/83/39/ba833948470c2f9731aa06075c797ba1.jpg)
