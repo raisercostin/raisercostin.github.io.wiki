@@ -1,6 +1,6 @@
 Un individ invata sa recunoasca rauvoitorii bazat pe caracteristicile lor. Dureaza, dar paguba provocata e suficient de puternica pentru a-l proteja in viitor de persoane toxice: cu tendinte agresive, rautacioase, santajiste, lenese, inselatoare, credule, etc.
 
-Un organism invata sa recunoasca rauvoitorii bazat pe caracteristicile lor **fizice**. Dureaza, dar paguba provocata e suficient de puternica pentru a-l proteja in viitor de intrusi.
+La nivelul de marime al unui virus un organism invata sa recunoasca rauvoitorii bazat pe caracteristicile lor **fizice**. Dureaza, dar paguba provocata e suficient de puternica pentru a-l proteja in viitor de intrusi.
 
 Antivirusul are caracteristicile fizice ale virusului si in felul asta invata corpul sa recunoasca formele intruse noi. Antivirusul nu are caracteristicile paguboase ale virusului.
 
