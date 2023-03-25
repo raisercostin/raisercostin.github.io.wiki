@@ -7,4 +7,5 @@ With the raise of AI the work on designing micro-languages for interactions betw
   - jupyter like notes
 - To Find
   - workflowy exports (including pics)
+  - 3d modeling (deseneaza plan temelie)
 
