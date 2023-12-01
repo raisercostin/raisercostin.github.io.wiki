@@ -22,6 +22,7 @@ If you want to let your child exercise his/her brain you could try these games
 - Knex
     - [knex ball machine](http://www.instructables.com/id/Metropolis-a-Knex-Ball-Machine)
     - [Thrill rides](http://www.knex.com/Thrill_Rides)
+- MP3 player pentru copii - https://fr.hoerbert.com/
 
 # Universe
 They can get a sense of big distances with these websites:
