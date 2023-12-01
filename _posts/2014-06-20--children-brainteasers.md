@@ -8,7 +8,7 @@ Slug: best-children-games-wiki
 # Games
 
 If you want to let your child exercise his/her brain you could try these games 
-
+- [turingtumble] https://upperstory.com/turingtumble/ - math and physical programming
 - [Blokus](http://en.wikipedia.org/wiki/Blokus)
 - [Blokus junior](http://en.wikipedia.org/wiki/Blokus#Blokus_Junior)
 - [Tangram](http://en.wikipedia.org/wiki/Tangram)
