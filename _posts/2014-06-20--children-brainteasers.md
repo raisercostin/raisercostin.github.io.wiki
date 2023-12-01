@@ -10,6 +10,7 @@ Slug: best-children-games-wiki
 If you want to let your child exercise his/her brain you could try these games 
 - [turingtumble] https://upperstory.com/turingtumble/ - math and physical programming
 - [Blokus](http://en.wikipedia.org/wiki/Blokus)
+  - ![Blokus](![image](https://github.com/raisercostin/raisercostin.github.io/assets/1624467/3531ba09-80bf-4e6e-a799-15457e26d374) =20x20)
 - [Blokus junior](http://en.wikipedia.org/wiki/Blokus#Blokus_Junior)
 - [Tangram](http://en.wikipedia.org/wiki/Tangram)
 - [Thinkfun](http://www.thinkfun.com/rectangle)
@@ -86,7 +87,6 @@ Learn programming resources/games/classes for everyone.
 PS. Most of the kid games are recommended by Mihai S. 
 
 # Games Box
-![Blokus](http://upload.wikimedia.org/wikipedia/en/9/91/Blokus.jpg =20x20)
 ![Blokus junior](http://s.s-bol.com/imgbase0/imagebase/large/FC/6/8/8/4/1004004011284886_1.jpg)
 ![Thinkfun](http://www.thinkfun.com/sites/default/files/images/product_library/aha_rectangle/AHARecTa_1310_lores.jpg?1284504303)
 ![spacerails](http://www.spacerails.com/wp-content/uploads/2012/10/spacerail-level-1-300x300.jpg)
