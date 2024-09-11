@@ -1,3 +1,5 @@
+slug: 2024-planul-cadru-invatamant-primar
+---
 ![image](https://github.com/user-attachments/assets/dd410714-f041-452b-9a7c-815d6a6e50c3)
 
 ## Legislatie
