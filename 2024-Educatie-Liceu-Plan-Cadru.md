@@ -4,6 +4,14 @@ Legislație relevanta privind planurile-cadru de învățământ liceal cu Link-
 
 - planuri cadru - ce materii si cate ore se fac - https://rocnee.eu/index.php/dcee-oriz/curriculum-oriz/planuri-cadru-actuale
 - programe scolare - ce contin materiile - https://rocnee.eu/index.php/dcee-oriz/curriculum-oriz/programe-scolare-front/programe-scolare-in-vigoare
+- https://www.edu.ro/invatamant-liceal
+
+## Tipuri
+Învățământul liceal este centrat pe dezvoltarea şi diversificarea competenţelor-cheie şi pe formarea competenţelor specifice în funcţie de filieră, profil, specializare sau calificare.
+Cuprinde următoarele filiere şi profiluri:
+- filiera teoretică (profilurile umanist şi real)
+- filiera tehnologică (profilurile tehnic, servicii, resurse naturale şi protecţia mediului)
+- filiera vocaţională (profilurile militar, teologic, sportiv, artistic şi pedagogic)
 
 ## **Tabel Sinoptic al Planurilor-Cadru de Învățământ Liceal**
 
