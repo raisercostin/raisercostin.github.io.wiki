@@ -12,8 +12,8 @@ Legislație relevanta privind planurile-cadru de învățământ liceal cu Link-
   - 2016 - [OPȚIUNILE DE EDUCAȚIE ȘI FORMARE PROFESIONALĂ ALE ABSOLVENȚILOR DE CLASA A VIII-A](http://ismb.edu.ro/documente/invatamant/profesional_tehnic/2016/01_Document_concept.pdf)
   - invatamantul dual
     - https://usr.ro/proiect/invatamantul-dual-solutia-la-criza-fortei-de-munca/
-- sinteza din documentul concept
-  ![image](https://github.com/user-attachments/assets/226b821c-cb2d-4d99-8600-46bc43c1caa4)
+- documente exemplu de clarificare
+  - https://liceulnikolatesla.ro/wp-content/uploads/2020/11/PAS_2020_2021.pdf
 
 ## Tipuri
 Învățământul liceal este centrat pe dezvoltarea şi diversificarea competenţelor-cheie şi pe formarea competenţelor specifice în funcţie de filieră, profil, specializare sau calificare.
@@ -42,3 +42,8 @@ Cuprinde următoarele filiere şi profiluri:
 
 ## **Note**
 - Cateva legi nu sunt disponibile pe just.ro asa cum cere legea europeana si pot fi consultate doar in forma de pe rocnee.eu
+- Sinteza din documentul concept
+  ![image](https://github.com/user-attachments/assets/226b821c-cb2d-4d99-8600-46bc43c1caa4)
+  ![image](https://github.com/user-attachments/assets/9d7a1c8d-4ac7-4aa1-9cfb-05ff3b96e992)
+  ![image](https://github.com/user-attachments/assets/62c3c1e2-7ad4-4dfa-9edb-aeee7b8013c1)
+  ![image](https://github.com/user-attachments/assets/c3d67529-a6bd-4620-9acc-f09d1236c20b)
