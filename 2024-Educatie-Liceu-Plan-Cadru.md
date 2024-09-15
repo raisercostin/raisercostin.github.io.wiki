@@ -39,11 +39,12 @@ Cuprinde următoarele filiere şi profiluri:
 | **Vocațională**      | **Pedagogic**             | IX - XII    | -                                                      | OMECTS nr. 5347/2011 - indisponibil just.ro                                                                                           | OMEN nr. 4927/2013 - indisponibil just.ro<br>OME nr. 3670/2023 - indisponibil just.ro                                                         | [OMECTS nr. 5347/2011](https://rocnee.eu/images/rocnee/fisiere/planuri-cadru/liceal/OMECTS%20nr.%205347_2011%20privind%20aprobarea%20planurilor-cadru%20de%20inv.%20pentru%20cls.%20a-IX-a%20-%20a%20XII-a_%20filiera%20vocationala_profil%20pedagogic.pdf)<br>[OMEN nr. 4927/2013](https://rocnee.eu/images/rocnee/fisiere/planuri-cadru/liceal/OMEN_nr._4927_2013_privind_modificarea_si_completarea_OMECTS_nr._5347_2011.pdf)<br>[OME nr. 3670/2023](https://rocnee.eu/images/rocnee/fisiere/planuri-cadru/liceal/Ordinul_3.670_13.02.2023.pdf) |
 | **Seral**            | -                         | IX - XII    | Seral                                                 | OMEC nr. 4051/2006 - indisponibil just.ro                                                          | OME nr. 3669/2023 - indisponibil just.ro                                                                  | [OMEC nr. 4051/2006](https://rocnee.eu/images/rocnee/fisiere/planuri-cadru/liceal/OMEC%20nr.%204051_2006_%20cu%20privire%20la%20aprobarea%20Planurilor-cadru%20de%20invatamant%20pentru%20invatamantul%20seral.pdf)<br>[OME nr. 3669/2023](https://rocnee.eu/images/rocnee/fisiere/planuri-cadru/liceal/ORDIN%203669_13.02.2023%20.pdf)    |
 
-
 ## **Note**
+
 - Cateva legi nu sunt disponibile pe just.ro asa cum cere legea europeana si pot fi consultate doar in forma de pe rocnee.eu
 - Sinteza din documentul concept
-  ![image](https://github.com/user-attachments/assets/226b821c-cb2d-4d99-8600-46bc43c1caa4)
-  ![image](https://github.com/user-attachments/assets/9d7a1c8d-4ac7-4aa1-9cfb-05ff3b96e992)
-  ![image](https://github.com/user-attachments/assets/62c3c1e2-7ad4-4dfa-9edb-aeee7b8013c1)
-  ![image](https://github.com/user-attachments/assets/c3d67529-a6bd-4620-9acc-f09d1236c20b)
+  
+  | sistem normal | sistem dual|
+  |-|-|
+  | ![image](https://github.com/user-attachments/assets/226b821c-cb2d-4d99-8600-46bc43c1caa4) | ![image](https://github.com/user-attachments/assets/62c3c1e2-7ad4-4dfa-9edb-aeee7b8013c1) |
+  | ![image](https://github.com/user-attachments/assets/9d7a1c8d-4ac7-4aa1-9cfb-05ff3b96e992) | ![image](https://github.com/user-attachments/assets/c3d67529-a6bd-4620-9acc-f09d1236c20b) |
