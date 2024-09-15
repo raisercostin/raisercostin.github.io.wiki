@@ -3,7 +3,9 @@
 Legislație relevanta privind planurile-cadru de învățământ liceal cu Link-uri Complete către Legislatie.just.ro și Rocnee.eu .
 
 - planuri cadru - ce materii si cate ore se fac - https://rocnee.eu/index.php/dcee-oriz/curriculum-oriz/planuri-cadru-actuale
-- programe scolare - ce contin materiile - https://rocnee.eu/index.php/dcee-oriz/curriculum-oriz/programe-scolare-front/programe-scolare-in-vigoare
+- programe scolare - ce contin materiile
+  - https://rocnee.eu/index.php/dcee-oriz/curriculum-oriz/programe-scolare-front/programe-scolare-in-vigoare
+  - https://rocnee.eu/index.php/dcee-oriz/curriculum-oriz/programe-scolare-front/planuri-cadru-de-invatamant-si-programe-scolare-invatamant-liceal-2023-docx
 - https://www.edu.ro/invatamant-liceal
 
 ## Tipuri
