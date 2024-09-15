@@ -1,25 +1,5 @@
 # 2024-09-14 Limpezit - Planuri-Cadru de Învățământ Liceal
 
-Legislație relevanta privind planurile-cadru de învățământ liceal cu Link-uri Complete către Legislatie.just.ro și Rocnee.eu .
-
-- planuri cadru - ce materii si cate ore se fac - https://rocnee.eu/index.php/dcee-oriz/curriculum-oriz/planuri-cadru-actuale
-- programe scolare - ce contin materiile
-  - https://rocnee.eu/index.php/dcee-oriz/curriculum-oriz/programe-scolare-front/programe-scolare-in-vigoare
-  - https://rocnee.eu/index.php/dcee-oriz/curriculum-oriz/programe-scolare-front/planuri-cadru-de-invatamant-si-programe-scolare-invatamant-liceal-2023-docx
-- https://www.edu.ro/invatamant-liceal
-- expunere de motive
-  - 2005? - [Expunere de motive Legea invatamantului preuniversitar](https://isj.educv.ro/sites/default/files/Expunere%20de%20motive%20Legea%20invatamantului%20preuniversitar.pdf)
-  - 2016 - [OPȚIUNILE DE EDUCAȚIE ȘI FORMARE PROFESIONALĂ ALE ABSOLVENȚILOR DE CLASA A VIII-A](http://ismb.edu.ro/documente/invatamant/profesional_tehnic/2016/01_Document_concept.pdf)
-  - invatamantul dual
-    - https://usr.ro/proiect/invatamantul-dual-solutia-la-criza-fortei-de-munca/
-- documente exemplu de clarificare
-  - https://liceulnikolatesla.ro/wp-content/uploads/2020/11/PAS_2020_2021.pdf
-- ISCED - https://en.wikipedia.org/wiki/International_Standard_Classification_of_Education
-  - [Vocational education and training in Europe VET in Europe database](https://www.cedefop.europa.eu/en/tools/vet-in-europe/systems/romania-u2)
-    - ![image](https://github.com/user-attachments/assets/44fd9dbe-ebaa-4aa3-93ff-ab8b68b38ea3)
-- EQF - https://en.wikipedia.org/wiki/European_Qualifications_Framework
-- PISA tests - https://www.oecd.org/en/about/programmes/pisa/pisa-test.html
-
 ## Tipuri
 Învățământul liceal este centrat pe dezvoltarea şi diversificarea competenţelor-cheie şi pe formarea competenţelor specifice în funcţie de filieră, profil, specializare sau calificare.
 Cuprinde următoarele filiere şi profiluri:
@@ -43,6 +23,29 @@ Cuprinde următoarele filiere şi profiluri:
 | **Vocațională**      | **Teologic**              | IX - XII    | **Cultul Romano-Catolic** (limba maghiară), ghid turism religios | [OMEN nr. 4217/2018](https://legislatie.just.ro/Public/DetaliiDocument/203943)                                                         | [OME nr. 3672/2023](https://legislatie.just.ro/Public/DetaliiDocumentAfis/265281)                                                         | [OMEN nr. 4217/2018](https://rocnee.eu/images/rocnee/fisiere/planuri-cadru/liceal/OMEN_nr._4217_2018_Romano-catolic_lb._maghiara_Ghid_turism_religios.pdf)<br>[OME nr. 3672/2023](https://rocnee.eu/images/rocnee/fisiere/planuri-cadru/liceal/ordinul-3-672-2023-m-of-155-din-23-feb-2023.pdf) |
 | **Vocațională**      | **Pedagogic**             | IX - XII    | -                                                      | OMECTS nr. 5347/2011 - indisponibil just.ro                                                                                           | OMEN nr. 4927/2013 - indisponibil just.ro<br>OME nr. 3670/2023 - indisponibil just.ro                                                         | [OMECTS nr. 5347/2011](https://rocnee.eu/images/rocnee/fisiere/planuri-cadru/liceal/OMECTS%20nr.%205347_2011%20privind%20aprobarea%20planurilor-cadru%20de%20inv.%20pentru%20cls.%20a-IX-a%20-%20a%20XII-a_%20filiera%20vocationala_profil%20pedagogic.pdf)<br>[OMEN nr. 4927/2013](https://rocnee.eu/images/rocnee/fisiere/planuri-cadru/liceal/OMEN_nr._4927_2013_privind_modificarea_si_completarea_OMECTS_nr._5347_2011.pdf)<br>[OME nr. 3670/2023](https://rocnee.eu/images/rocnee/fisiere/planuri-cadru/liceal/Ordinul_3.670_13.02.2023.pdf) |
 | **Seral**            | -                         | IX - XII    | Seral                                                 | OMEC nr. 4051/2006 - indisponibil just.ro                                                          | OME nr. 3669/2023 - indisponibil just.ro                                                                  | [OMEC nr. 4051/2006](https://rocnee.eu/images/rocnee/fisiere/planuri-cadru/liceal/OMEC%20nr.%204051_2006_%20cu%20privire%20la%20aprobarea%20Planurilor-cadru%20de%20invatamant%20pentru%20invatamantul%20seral.pdf)<br>[OME nr. 3669/2023](https://rocnee.eu/images/rocnee/fisiere/planuri-cadru/liceal/ORDIN%203669_13.02.2023%20.pdf)    |
+## Legislatie
+
+Legislație relevanta privind planurile-cadru de învățământ liceal:
+
+- planuri cadru - ce materii si cate ore se fac - https://rocnee.eu/index.php/dcee-oriz/curriculum-oriz/planuri-cadru-actuale
+- programe scolare - ce contin materiile
+  - https://rocnee.eu/index.php/dcee-oriz/curriculum-oriz/programe-scolare-front/programe-scolare-in-vigoare
+  - https://rocnee.eu/index.php/dcee-oriz/curriculum-oriz/programe-scolare-front/planuri-cadru-de-invatamant-si-programe-scolare-invatamant-liceal-2023-docx
+- https://www.edu.ro/invatamant-liceal
+- expunere de motive
+  - 2005? - [Expunere de motive Legea invatamantului preuniversitar](https://isj.educv.ro/sites/default/files/Expunere%20de%20motive%20Legea%20invatamantului%20preuniversitar.pdf)
+  - 2016 - [OPȚIUNILE DE EDUCAȚIE ȘI FORMARE PROFESIONALĂ ALE ABSOLVENȚILOR DE CLASA A VIII-A](http://ismb.edu.ro/documente/invatamant/profesional_tehnic/2016/01_Document_concept.pdf)
+  - invatamantul dual
+    - https://usr.ro/proiect/invatamantul-dual-solutia-la-criza-fortei-de-munca/
+- documente exemplu de clarificare
+  - https://liceulnikolatesla.ro/wp-content/uploads/2020/11/PAS_2020_2021.pdf
+- ISCED - https://en.wikipedia.org/wiki/International_Standard_Classification_of_Education
+  - [Vocational education and training in Europe VET in Europe database](https://www.cedefop.europa.eu/en/tools/vet-in-europe/systems/romania-u2)
+    - ![image](https://github.com/user-attachments/assets/44fd9dbe-ebaa-4aa3-93ff-ab8b68b38ea3)
+- EQF
+  - https://en.wikipedia.org/wiki/European_Qualifications_Framework
+  - https://europass.europa.eu/en/description-eight-eqf-levels
+- PISA tests - https://www.oecd.org/en/about/programmes/pisa/pisa-test.html
 
 ## **Note**
 
