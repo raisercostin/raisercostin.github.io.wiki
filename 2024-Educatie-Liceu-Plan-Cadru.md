@@ -14,8 +14,9 @@ Legislație relevanta privind planurile-cadru de învățământ liceal cu Link-
     - https://usr.ro/proiect/invatamantul-dual-solutia-la-criza-fortei-de-munca/
 - documente exemplu de clarificare
   - https://liceulnikolatesla.ro/wp-content/uploads/2020/11/PAS_2020_2021.pdf
-- [Vocational education and training in Europe VET in Europe database](https://www.cedefop.europa.eu/en/tools/vet-in-europe/systems/romania-u2)
-  - ![image](https://github.com/user-attachments/assets/44fd9dbe-ebaa-4aa3-93ff-ab8b68b38ea3)
+- ISCED - https://en.wikipedia.org/wiki/International_Standard_Classification_of_Education
+  - [Vocational education and training in Europe VET in Europe database](https://www.cedefop.europa.eu/en/tools/vet-in-europe/systems/romania-u2)
+    - ![image](https://github.com/user-attachments/assets/44fd9dbe-ebaa-4aa3-93ff-ab8b68b38ea3)
 
 
 ## Tipuri
