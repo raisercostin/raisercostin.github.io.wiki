@@ -17,7 +17,8 @@ Legislație relevanta privind planurile-cadru de învățământ liceal cu Link-
 - ISCED - https://en.wikipedia.org/wiki/International_Standard_Classification_of_Education
   - [Vocational education and training in Europe VET in Europe database](https://www.cedefop.europa.eu/en/tools/vet-in-europe/systems/romania-u2)
     - ![image](https://github.com/user-attachments/assets/44fd9dbe-ebaa-4aa3-93ff-ab8b68b38ea3)
-
+- EQF - https://en.wikipedia.org/wiki/European_Qualifications_Framework
+- PISA tests - https://www.oecd.org/en/about/programmes/pisa/pisa-test.html
 
 ## Tipuri
 Învățământul liceal este centrat pe dezvoltarea şi diversificarea competenţelor-cheie şi pe formarea competenţelor specifice în funcţie de filieră, profil, specializare sau calificare.
