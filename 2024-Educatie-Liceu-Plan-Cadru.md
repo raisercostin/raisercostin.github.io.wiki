@@ -10,6 +10,10 @@ Legislație relevanta privind planurile-cadru de învățământ liceal cu Link-
 - expunere de motive
   - 2005? - [Expunere de motive Legea invatamantului preuniversitar](https://isj.educv.ro/sites/default/files/Expunere%20de%20motive%20Legea%20invatamantului%20preuniversitar.pdf)
   - 2016 - [OPȚIUNILE DE EDUCAȚIE ȘI FORMARE PROFESIONALĂ ALE ABSOLVENȚILOR DE CLASA A VIII-A](http://ismb.edu.ro/documente/invatamant/profesional_tehnic/2016/01_Document_concept.pdf)
+  - invatamantul dual
+    - https://usr.ro/proiect/invatamantul-dual-solutia-la-criza-fortei-de-munca/
+- sinteza din documentul concept
+  ![image](https://github.com/user-attachments/assets/226b821c-cb2d-4d99-8600-46bc43c1caa4)
 
 ## Tipuri
 Învățământul liceal este centrat pe dezvoltarea şi diversificarea competenţelor-cheie şi pe formarea competenţelor specifice în funcţie de filieră, profil, specializare sau calificare.
