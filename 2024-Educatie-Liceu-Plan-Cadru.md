@@ -32,6 +32,7 @@ Legislație relevanta privind planurile-cadru de învățământ liceal:
   - https://rocnee.eu/index.php/dcee-oriz/curriculum-oriz/programe-scolare-front/programe-scolare-in-vigoare
   - https://rocnee.eu/index.php/dcee-oriz/curriculum-oriz/programe-scolare-front/planuri-cadru-de-invatamant-si-programe-scolare-invatamant-liceal-2023-docx
 - https://www.edu.ro/invatamant-liceal
+  - [Anexă la adresa MEN nr. 25.625/30.01.2019 - Lista modulelor principale de specialitate din aria curriculară Tehnologii corespunzătoare fiecărei calificări profesionale de nivel 4 a Cadrului național al calificărilor pentru admiterea absolvenților ciclului inferior al liceului în ciclul superior al liceului – filiera tehnologică](https://www.edu.ro/sites/default/files/Lista%20disciplinelor%20principale.pdf)
 - expunere de motive
   - 2005? - [Expunere de motive Legea invatamantului preuniversitar](https://isj.educv.ro/sites/default/files/Expunere%20de%20motive%20Legea%20invatamantului%20preuniversitar.pdf)
   - 2016 - [OPȚIUNILE DE EDUCAȚIE ȘI FORMARE PROFESIONALĂ ALE ABSOLVENȚILOR DE CLASA A VIII-A](http://ismb.edu.ro/documente/invatamant/profesional_tehnic/2016/01_Document_concept.pdf)
@@ -46,7 +47,6 @@ Legislație relevanta privind planurile-cadru de învățământ liceal:
   - https://en.wikipedia.org/wiki/European_Qualifications_Framework
   - https://europass.europa.eu/en/description-eight-eqf-levels
 - PISA tests - https://www.oecd.org/en/about/programmes/pisa/pisa-test.html
-
 ## **Note**
 
 - Cateva legi nu sunt disponibile pe just.ro asa cum cere legea europeana si pot fi consultate doar in forma de pe rocnee.eu
