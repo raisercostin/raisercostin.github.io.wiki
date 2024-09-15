@@ -31,6 +31,7 @@ Legislație relevanta privind planurile-cadru de învățământ liceal:
 - programe scolare - ce contin materiile
   - https://rocnee.eu/index.php/dcee-oriz/curriculum-oriz/programe-scolare-front/programe-scolare-in-vigoare
   - https://rocnee.eu/index.php/dcee-oriz/curriculum-oriz/programe-scolare-front/planuri-cadru-de-invatamant-si-programe-scolare-invatamant-liceal-2023-docx
+- https://eprofu.ro/tehnic/
 - https://www.edu.ro/invatamant-liceal
   - [Anexă la adresa MEN nr. 25.625/30.01.2019 - Lista modulelor principale de specialitate din aria curriculară Tehnologii corespunzătoare fiecărei calificări profesionale de nivel 4 a Cadrului național al calificărilor pentru admiterea absolvenților ciclului inferior al liceului în ciclul superior al liceului – filiera tehnologică](https://www.edu.ro/sites/default/files/Lista%20disciplinelor%20principale.pdf)
 - expunere de motive
